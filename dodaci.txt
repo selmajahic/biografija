@@ -1,0 +1,6 @@
+1. Klizač crteža na stranici Radovi: četiri crteža se listaju strelicama lijevo-desno, bez JavaScripta (linkovi na id slajda i scroll-snap).
+2. Rasklopivi tekst na Blogu: svaka objava prikazuje kratak uvod, a cijeli tekst se otvara klikom na "Pročitaj cijeli tekst" (details i summary).
+3. Oznaka (badge) iznad glavnog naslova na svakoj stranici: narandžasta zaobljena oznaka sa kratkom porukom, npr. "Otvorena za nove prilike".
+4. Istaknut "Ključni rezultat" kod radnog iskustva: blockquote sa svijetloplavom pozadinom i plavom trakom s lijeve strane.
+5. Kutije se blago podignu kada se pređe mišem preko njih (transform: translateY na .box:hover).
+6. Preuzimanje klasičnog CV-a u PDF formatu iz podnožja svake stranice.

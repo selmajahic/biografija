@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moji radovi – Selma Jahić</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Selma Jahić</a>
+        <nav aria-label="Glavna navigacija">
+            <ul>
+                <li><a href="index.html">Biografija</a></li>
+                <li><a href="radovi.html" class="active" aria-current="page">Radovi</a></li>
+                <li><a href="blog.html">Studije slučaja</a></li>
+                <li><a href="kontakt.html" class="btn-nav">Kontaktiraj me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="box hero-intro" aria-labelledby="radovi-naslov">
+            <span class="badge">Ono što sam napravila</span>
+            <h1 id="radovi-naslov">Moji radovi</h1>
+            <p class="tekst-siv">
+                Izbor radova iz studija, nastave i posla: od magistarskog rada iz hemije do programa koji su ubrzali svakodnevni posao.
+            </p>
+        </section>
+
+        <!-- GALERIJA: grid koji se sam prelama -->
+        <section class="galerija" aria-label="Galerija radova">
+            <article class="box rad">
+                <figure>
+                    <img src="slike/magistarski.jpg" alt="Ruka drži akademsku kapu sa resicom" width="1200" height="801">
+                    <figcaption>Foto: <a href="https://www.pexels.com/photo/hand-holding-academic-cap-with-string-14658819/" class="izvor-link">Towfiqu barbhuiya, Pexels</a></figcaption>
+                </figure>
+                <div class="rad-tekst">
+                    <h2>Magistarski rad iz inženjerske hemije</h2>
+                    <p>"Poređenje dva ekstrakciona metoda za određivanje metala u tragovima u tlu na području grada Kiseljaka atomskom apsorpcionom spektrometrijom."Rad kojim sam na Prirodno-matematičkom fakultetu u Sarajevu 2011. godine stekla zvanje magistra inženjerske hemije.</p>
+                </div>
+            </article>
+
+            <article class="box rad">
+                <figure>
+                    <img src="slike/diplomski.jpg" alt="Diploma i smotani papir vezan trakom na rozoj podlozi" width="1200" height="801">
+                    <figcaption>Foto: <a href="https://www.pexels.com/photo/rolled-white-paper-and-a-certificate-on-a-pink-surface-8177922/" class="izvor-link">Leeloo The First, Pexels</a></figcaption>
+                </figure>
+                <div class="rad-tekst">
+                    <h2>Diplomski rad iz hemije</h2>
+                    <p>„Kvantitativna analiza holesterola u postmortem moždanom tkivu čovjeka“, rad kojim sam 2009. godine stekla zvanje diplomiranog inženjera hemije. Laboratorijski dio sam radila na uređajima Branson Sonifier Cell Disruptor B15 i Perkin-Elmer luminescentnom spektrofotometru.</p>
+                </div>
+            </article>
+
+            <article class="box rad">
+                <figure>
+                    <img src="slike/slonova-pasta.jpg" alt="Ogled slonova pasta: gusta zelena pjena izlazi iz plastične posude, pored su boca i radna sveska sa uputstvom" width="716" height="490">
+                    <figcaption>Ogled „Slonova pasta“</figcaption>
+                </figure>
+                <div class="rad-tekst">
+                    <h2>Ogledi za nastavu hemije</h2>
+                    <p>U nastavi hemije često izvodim oglede. Evo jednog interesantnog primjera iz mog svakodnevnog rada: moj omiljeni ogled pod nazivom „Slonova pasta“. Učenici ovaj ogled posebno vole i uvijek ga sa radošću iščekuju. Dok gledaju kako pjena raste, najlakše im je objasniti šta se dešava u hemijskoj reakciji.</p>
+                </div>
+            </article>
+
+            <article class="box rad rad-veliki">
+                <!-- KLIZAČ: jedan crtež, strelice vode na sljedeći (bez JavaScripta) -->
+                <div class="klizac">
+                    <figure class="slajd" id="crtez-1">
+                        <img src="slike/crvena-haljina-sa-volanima.jpg" alt="Crtež crvene haljine bez naramenica sa prugama i slojevima volana" width="900" height="1195">
+                        <figcaption>
+                            <a href="#crtez-4" class="strelica" aria-label="Prethodni crtež">&#8249;</a>
+                            <span>Crvena haljina sa volanima <span class="brojac">(1/4)</span></span>
+                            <a href="#crtez-2" class="strelica" aria-label="Sljedeći crtež">&#8250;</a>
+                        </figcaption>
+                    </figure>
+                    <figure class="slajd" id="crtez-2">
+                        <img src="slike/plava-haljina.jpg" alt="Crtež tirkizne drapirane haljine na jedno rame sa prorezom" width="900" height="1195">
+                        <figcaption>
+                            <a href="#crtez-1" class="strelica" aria-label="Prethodni crtež">&#8249;</a>
+                            <span>Plava drapirana haljina <span class="brojac">(2/4)</span></span>
+                            <a href="#crtez-3" class="strelica" aria-label="Sljedeći crtež">&#8250;</a>
+                        </figcaption>
+                    </figure>
+                    <figure class="slajd" id="crtez-3">
+                        <img src="slike/prozirna-crna-haljina.jpg" alt="Crtež crne čipkane haljine sa prozirnim rukavima i šlepom" width="900" height="1195">
+                        <figcaption>
+                            <a href="#crtez-2" class="strelica" aria-label="Prethodni crtež">&#8249;</a>
+                            <span>Prozirna crna haljina <span class="brojac">(3/4)</span></span>
+                            <a href="#crtez-4" class="strelica" aria-label="Sljedeći crtež">&#8250;</a>
+                        </figcaption>
+                    </figure>
+                    <figure class="slajd" id="crtez-4">
+                        <img src="slike/zuta-svecana-haljina.jpg" alt="Crtež svečane žute haljine sa širokom suknjom i šarama" width="900" height="1195">
+                        <figcaption>
+                            <a href="#crtez-3" class="strelica" aria-label="Prethodni crtež">&#8249;</a>
+                            <span>Žuta svečana haljina <span class="brojac">(4/4)</span></span>
+                            <a href="#crtez-1" class="strelica" aria-label="Sljedeći crtež">&#8250;</a>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div class="rad-tekst">
+                    <h2>Crteži odjeće (hobi)</h2>
+                    <p>U slobodno vrijeme učim crtati modnu odjeću uz video lekcije. Ovdje su četiri od mojih najljepših crteža, a imam ih još mnogo. Ako želite vidjeti i ostale, javite mi se i rado ću vam ih pokazati. Modeli nisu moji originalni dizajni, nego vježbe po kojima usavršavam tehniku crtanja.</p>
+                </div>
+            </article>
+
+            <article class="box rad">
+                <figure>
+                    <img src="slike/baza.jpg" alt="Osoba pregleda tabelu sa podacima na ekranu laptopa" width="1200" height="1800">
+                    <figcaption>Foto: <a href="https://www.pexels.com/photo/person-analyzing-data-on-laptop-screen-34639577/" class="izvor-link">Wolf Art, Pexels</a></figcaption>
+                </figure>
+                <div class="rad-tekst">
+                    <h2>Baza narudžbi</h2>
+                    <p>Baza u koju se narudžba unese jednom, a iz nje se sa par klikova prave deklaracija, potvrda narudžbe i faktura.</p>
+                </div>
+            </article>
+
+            <article class="box rad">
+                <figure>
+                    <img src="slike/portfolio.jpg" alt="Naslovna stranica ovog portfolija sa zaglavljem, uvodom i fotografijom" width="1200" height="900">
+                    <figcaption>Screenshot: Selma Jahić</figcaption>
+                </figure>
+                <div class="rad-tekst">
+                    <h2>Lični portfolio</h2>
+                    <p>Ova web stranica, napravljena čistim HTML-om i CSS-om, bez biblioteka i bez JavaScripta.</p>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>Zainteresovani ste za saradnju, ili imate pitanje o nekom od tekstova?</h2>
+        <p>Rado ću vam to detaljnije objasniti. Pošaljite upit direktno putem forme ili preuzmite klasični CV.</p>
+        <nav aria-label="Linkovi u podnožju">
+            <ul>
+                <li><a href="kontakt.html">Otvori kontakt formu →</a></li>
+                <li><a href="CURRICULUM%20VITAE%20Selma%20Jahic.pdf">Preuzmi PDF CV</a></li>
+            </ul>
+        </nav>
+        <p class="copyright">&copy; 2026 Selma Jahić</p>
+    </footer>
+
+</body>
+</html>

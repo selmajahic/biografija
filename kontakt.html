@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt i upit za posao – Selma Jahić</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Selma Jahić</a>
+        <nav aria-label="Glavna navigacija">
+            <ul>
+                <li><a href="index.html">Biografija</a></li>
+                <li><a href="radovi.html">Radovi</a></li>
+                <li><a href="blog.html">Studije slučaja</a></li>
+                <li><a href="kontakt.html" class="btn-nav active" aria-current="page">Kontaktiraj me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section class="box hero-intro" aria-labelledby="kontakt-naslov">
+            <span class="badge">Upit za zapošljavanje</span>
+            <h1 id="kontakt-naslov" class="naslov-kontakt">Pošaljite ponudu ili zakažite razgovor</h1>
+            <p class="tekst-siv">
+                Ispunite polja ispod kako bih imala sve potrebne informacije prije našeg prvog razgovora.
+            </p>
+        </section>
+
+        
+        <form action="mailto:ime.prezime@email.com" method="post" enctype="text/plain" class="grid-red-3">
+            
+            
+            <section class="box form-kolona" aria-label="Podaci o vama i poziciji">
+                <fieldset class="form-group">
+                    <legend>1. Osnovni podaci o vama</legend>
+                    
+                    <label for="ime">Vaše ime i prezime *</label>
+                    <input type="text" id="ime" name="ime" placeholder="npr. Ana Kovač" required>
+
+                    <label for="kompanija">Naziv kompanije / organizacije *</label>
+                    <input type="text" id="kompanija" name="kompanija" placeholder="npr. Studio d.o.o." required>
+
+                    <label for="email">Službena email adresa *</label>
+                    <input type="email" id="email" name="email" placeholder="ana@kompanija.ba" required>
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend>2. Detalji pozicije i uslovi</legend>
+
+                    <label for="vrsta-angazmana">Vrsta angažmana (Select)</label>
+                    <select id="vrsta-angazmana" name="vrsta_angazmana">
+                        <option value="puno-radno-vrijeme">Puno radno vrijeme (Ugovor o radu)</option>
+                        <option value="honorarno">Honorarni / projektni angažman</option>
+                        <option value="konsultacije">Kratke konsultacije</option>
+                        <option value="praksa">Stručno usavršavanje / ostalo</option>
+                    </select>
+
+                    <label for="datum-pocetka">Željeni datum početka rada (Date)</label>
+                    <input type="date" id="datum-pocetka" name="datum_pocetka">
+
+                    <label for="plata-km">Okvirni budžet / neto plata u KM (Number)</label>
+                    <input type="number" id="plata-km" name="plata_km" min="1000" max="15000" step="100" placeholder="npr. 2200">
+                </fieldset>
+
+                <fieldset class="form-group">
+                    <legend>3. Način rada (odaberite jednu opciju)</legend>
+                    
+                    <label class="choice-label">
+                        <input type="radio" name="nacin_rada" value="ured" checked>
+                        Rad iz ureda (Sarajevo i okolina)
+                    </label>
+
+                    <label class="choice-label">
+                        <input type="radio" name="nacin_rada" value="home">
+                        Kombinovani rad od kuće i ured
+                    </label>
+                    <label class="choice-label">
+                        <input type="radio" name="nacin_rada" value="hibridno">
+                        Rad u školi
+                    </label>
+
+                    <label class="choice-label">
+                        <input type="radio" name="nacin_rada" value="remote">
+                        Potpuno od kuće
+                    </label>
+                </fieldset>
+            </section>
+
+            <!-- DESNA KOLONA (Fieldset 4 iznad + Fieldset 5 produžen do dna) -->
+            <section class="box form-kolona kolona-poruka" aria-label="Vještine i poruka">
+                <fieldset class="form-group">
+                    <legend>4. Koje su vam vještine najvažnije?</legend>
+                    
+                    <label class="choice-label">
+                        <input type="checkbox" name="vjestine" value="vodjenje_projekata" checked>
+                        Nastavnik hemijske grupe predmeta
+                    </label>
+
+                    <label class="choice-label">
+                        <input type="checkbox" name="vjestine" value="analiza_podataka">
+                        Rad na administraciji i poslovnoj dokumentaciji
+                    </label>
+
+                    <label class="choice-label">
+                        <input type="checkbox" name="vjestine" value="komunikacija">
+                        Direktna komunikacija sa klijentima
+                    </label>
+
+                    <label class="choice-label">
+                        <input type="checkbox" name="vjestine" value="pisanje">
+                        Aktivno poznavanje engleskog jezika.
+                    </label>
+                </fieldset>
+
+                <fieldset class="form-group poruka-group">
+                    <legend>5. Dodatna poruka</legend>
+                    
+                    <label for="poruka">Opis pozicije ili prijedlog termina za razgovor *</label>
+                    <textarea id="poruka" name="poruka" placeholder="Opišite ukratko projekat ili ponudu za posao." required></textarea>
+                </fieldset>
+
+                <div class="form-actions">
+                    <button type="submit">Pošalji upit →</button>
+                    <button type="reset">Poništi unos (Reset)</button>
+                </div>
+            </section>
+
+        </form>
+
+        <!-- MAPA: gdje studiram -->
+        <section class="box mapa-sekcija" aria-labelledby="mapa-naslov">
+            <h2 id="mapa-naslov">Gdje me možete naći</h2>
+            <p class="tekst-siv">
+                Trenutno studiram kompjuterske nauke na Prirodno-matematičkom fakultetu u Sarajevu.
+            </p>
+            <iframe
+                src="https://maps.google.com/maps?q=Prirodno-matemati%C4%8Dki%20fakultet%20Sarajevo&amp;z=16&amp;output=embed"
+                title="Mapa Prirodno-matematičkog fakulteta u Sarajevu"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <h2>Zainteresovani ste za saradnju, ili imate pitanje o nekom od tekstova?</h2>
+        <p>Rado ću vam to detaljnije objasniti. Pošaljite upit direktno putem forme ili preuzmite klasični CV.</p>
+        <nav aria-label="Linkovi u podnožju">
+            <ul>
+                <li><a href="kontakt.html">Otvori kontakt formu →</a></li>
+                <li><a href="CURRICULUM%20VITAE%20Selma%20Jahic.pdf">Preuzmi PDF CV</a></li>
+            </ul>
+        </nav>
+        <p class="copyright">&copy; 2026 Selma Jahić</p>
+    </footer>
+
+</body>
+</html>
