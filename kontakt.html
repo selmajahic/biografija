@@ -54,7 +54,7 @@
                 <fieldset class="form-group">
                     <legend>2. Detalji pozicije i uslovi</legend>
 
-                    <label for="vrsta-angazmana">Vrsta angažmana (Select)</label>
+                    <label for="vrsta-angazmana">Vrsta angažmana</label>
                     <select id="vrsta-angazmana" name="vrsta_angazmana">
                         <option value="puno-radno-vrijeme">Puno radno vrijeme (Ugovor o radu)</option>
                         <option value="honorarno">Honorarni / projektni angažman</option>
@@ -62,10 +62,10 @@
                         <option value="praksa">Stručno usavršavanje / ostalo</option>
                     </select>
 
-                    <label for="datum-pocetka">Željeni datum početka rada (Date)</label>
+                    <label for="datum-pocetka">Željeni datum početka rada</label>
                     <input type="date" id="datum-pocetka" name="datum_pocetka">
 
-                    <label for="plata-km">Okvirni budžet / neto plata u KM (Number)</label>
+                    <label for="plata-km">Okvirni budžet / neto plata u KM</label>
                     <input type="number" id="plata-km" name="plata_km" min="1000" max="15000" step="100" placeholder="npr. 2200">
                 </fieldset>
 
@@ -78,33 +78,33 @@
                     </label>
 
                     <label class="choice-label">
-                        <input type="radio" name="nacin_rada" value="home">
+                        <input type="radio" name="nacin_rada" value="kombinovano">
                         Kombinovani rad od kuće i ured
                     </label>
                     <label class="choice-label">
-                        <input type="radio" name="nacin_rada" value="hibridno">
+                        <input type="radio" name="nacin_rada" value="skola">
                         Rad u školi
                     </label>
 
                     <label class="choice-label">
-                        <input type="radio" name="nacin_rada" value="remote">
+                        <input type="radio" name="nacin_rada" value="od_kuce">
                         Potpuno od kuće
                     </label>
                 </fieldset>
             </section>
 
             <!-- DESNA KOLONA (Fieldset 4 iznad + Fieldset 5 produžen do dna) -->
-            <section class="box form-kolona kolona-poruka" aria-label="Vještine i poruka">
+            <section class="box form-kolona" aria-label="Vještine i poruka">
                 <fieldset class="form-group">
                     <legend>4. Koje su vam vještine najvažnije?</legend>
                     
                     <label class="choice-label">
-                        <input type="checkbox" name="vjestine" value="vodjenje_projekata" checked>
+                        <input type="checkbox" name="vjestine" value="nastava_hemije" checked>
                         Nastavnik hemijske grupe predmeta
                     </label>
 
                     <label class="choice-label">
-                        <input type="checkbox" name="vjestine" value="analiza_podataka">
+                        <input type="checkbox" name="vjestine" value="administracija">
                         Rad na administraciji i poslovnoj dokumentaciji
                     </label>
 
@@ -114,7 +114,7 @@
                     </label>
 
                     <label class="choice-label">
-                        <input type="checkbox" name="vjestine" value="pisanje">
+                        <input type="checkbox" name="vjestine" value="engleski">
                         Aktivno poznavanje engleskog jezika.
                     </label>
                 </fieldset>
@@ -128,7 +128,7 @@
 
                 <div class="form-actions">
                     <button type="submit">Pošalji upit →</button>
-                    <button type="reset">Poništi unos (Reset)</button>
+                    <button type="reset">Poništi unos</button>
                 </div>
             </section>
 

@@ -473,14 +473,9 @@ footer nav a:hover {
     padding: 18px 24px 24px 24px;
 }
 
-.blog-body h1,
 .blog-body h2 {
     margin-bottom: 10px;
     color: var(--boja-tekst);
-}
-
-.blog-body h1 {
-    font-size: 2rem;
 }
 
 /* Kratki uvodni tekst ispod naslova članka */
@@ -721,7 +716,6 @@ textarea:focus {
 }
 
 .form-actions {
-    list-style: none;
     display: flex;
     gap: 12px;
     flex-wrap: wrap;
